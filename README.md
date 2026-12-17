@@ -1,17 +1,30 @@
-# kosfinder_mini
+# KosFinder Mini
 
-A new Flutter project.
+Aplikasi sederhana pencarian kos berbasis Flutter yang dibuat sebagai proyek praktikum Pemrograman Mobile dengan bantuan GitHub Copilot.
 
-## Getting Started
+## Fitur Aplikasi
+- Menampilkan 6 data kos dummy.
+- Menampilkan nama, harga per bulan, dan lokasi kos.
+- Pencarian kos berdasarkan nama.
+- Pencarian tidak membedakan huruf besar dan kecil.
+- Menambahkan dan membatalkan favorit.
+- Menampilkan pesan "Kos tidak ditemukan" jika hasil pencarian kosong.
 
-This project is a starting point for a Flutter application.
+## Teknologi
+- Flutter
+- Dart
+- Visual Studio Code
+- GitHub Copilot
 
-A few resources to get you started if this is your first Flutter project:
+## Cara Menjalankan
+1. Clone repository.
+2. Buka folder project di VS Code.
+3. Jalankan perintah:
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+```bash
+flutter pub get
+flutter run
+```
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Catatan
+Aplikasi menggunakan data dummy dan state lokal. Belum menggunakan backend atau database.
